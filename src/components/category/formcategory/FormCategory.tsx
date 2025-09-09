@@ -99,7 +99,7 @@ function FormCategory() {
           <label htmlFor="type">Tipo da Categoria</label>
           <input
             type="text"
-            placeholder="Ex: Produto, Serviço, etc."
+            placeholder="Ex: Produto, Serviço"
             name="type"
             className="rounded border-2 border-slate-700 p-2"
             value={category.type}
